@@ -1,0 +1,2846 @@
+{
+  "meals": [
+    {
+      "name": "Spaghetti Carbonara",
+      "cuisine": "Italian",
+      "dietary_tags": [],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Fettuccine Alfredo",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Penne Arrabbiata",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegan", "spicy"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Lasagna Bolognese",
+      "cuisine": "Italian",
+      "dietary_tags": [],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Mushroom Risotto",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Margherita Pizza",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Pepperoni Pizza",
+      "cuisine": "Italian",
+      "dietary_tags": [],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Four Cheese Pizza",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Prosciutto e Funghi Pizza",
+      "cuisine": "Italian",
+      "dietary_tags": [],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Caprese Salad",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegetarian", "gluten-free", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Gnocchi with Brown Butter Sage",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Osso Buco",
+      "cuisine": "Italian",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Parmigiana",
+      "cuisine": "Italian",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Eggplant Parmigiana",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Linguine alle Vongole",
+      "cuisine": "Italian",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Pesto Pasta with Cherry Tomatoes",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegetarian", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Cacio e Pepe",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegetarian", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Ravioli in Marinara Sauce",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Spaghetti Aglio e Olio",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegan", "dairy-free", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Stuffed Shells with Ricotta",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Sausage and Peppers",
+      "cuisine": "Italian",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Bruschetta with Fresh Tomatoes",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegan", "dairy-free", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Cioppino Seafood Stew",
+      "cuisine": "Italian",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Saltimbocca alla Romana",
+      "cuisine": "Italian",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Risotto alla Milanese",
+      "cuisine": "Italian",
+      "dietary_tags": ["gluten-free", "vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Seafood Risotto",
+      "cuisine": "Italian",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Bolognese Pasta",
+      "cuisine": "Italian",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Prosciutto and Melon",
+      "cuisine": "Italian",
+      "dietary_tags": ["gluten-free", "dairy-free", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Italian Meatball Sub",
+      "cuisine": "Italian",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Baked Ziti",
+      "cuisine": "Italian",
+      "dietary_tags": [],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Pappardelle with Wild Boar Ragu",
+      "cuisine": "Italian",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Tortellini in Brodo",
+      "cuisine": "Italian",
+      "dietary_tags": [],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Antipasto Platter",
+      "cuisine": "Italian",
+      "dietary_tags": ["gluten-free", "quick"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Piccata di Pollo",
+      "cuisine": "Italian",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Vodka Penne alla Vodka",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "White Pizza with Garlic",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Orecchiette with Broccoli Rabe",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegan", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Tiramisu",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Panna Cotta",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Cannoli",
+      "cuisine": "Italian",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Carne Asada Tacos",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Carnitas Tacos",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Al Pastor Tacos",
+      "cuisine": "Mexican",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Fish Tacos with Chipotle Crema",
+      "cuisine": "Mexican",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Burrito Bowl",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Beef Burrito Supreme",
+      "cuisine": "Mexican",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Enchiladas Verdes",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Beef Enchiladas with Red Sauce",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Cheese Quesadilla",
+      "cuisine": "Mexican",
+      "dietary_tags": ["vegetarian", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Fajitas",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Steak Fajitas",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Shrimp Fajitas",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Chiles Rellenos",
+      "cuisine": "Mexican",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Tamales with Pork",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Tamales",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Nachos Supreme",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Guacamole with Chips",
+      "cuisine": "Mexican",
+      "dietary_tags": ["vegan", "gluten-free", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Mexican Street Corn",
+      "cuisine": "Mexican",
+      "dietary_tags": ["vegetarian", "gluten-free", "quick"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Pozole Rojo",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Tostadas",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Birria Tacos",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free", "spicy"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Barbacoa Tacos",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Huevos Rancheros",
+      "cuisine": "Mexican",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Chilaquiles with Eggs",
+      "cuisine": "Mexican",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Sopes with Carnitas",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Gorditas",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Mexican Rice and Beans",
+      "cuisine": "Mexican",
+      "dietary_tags": ["vegan", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Tinga de Pollo",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Churros with Chocolate",
+      "cuisine": "Mexican",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Tres Leches Cake",
+      "cuisine": "Mexican",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Molletes",
+      "cuisine": "Mexican",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Torta Ahogada",
+      "cuisine": "Mexican",
+      "dietary_tags": ["spicy"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Cochinita Pibil",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Mole Poblano with Chicken",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Beef Chimichanga",
+      "cuisine": "Mexican",
+      "dietary_tags": [],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Kung Pao Chicken",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Sweet and Sour Pork",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Beef and Broccoli",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "General Tso's Chicken",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free", "spicy"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Orange Chicken",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Mapo Tofu",
+      "cuisine": "Chinese",
+      "dietary_tags": ["vegetarian", "gluten-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Char Siu Pork",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Beef Chow Mein",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Lo Mein",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Vegetable Fried Rice",
+      "cuisine": "Chinese",
+      "dietary_tags": ["vegetarian", "dairy-free", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Yang Chow Fried Rice",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Pork Dumplings",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Vegetable Dumplings",
+      "cuisine": "Chinese",
+      "dietary_tags": ["vegetarian", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Soup Dumplings (Xiaolongbao)",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Peking Duck",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Hot and Sour Soup",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Wonton Soup",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Dan Dan Noodles",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Szechuan Beef",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Mongolian Beef",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Crispy Honey Walnut Shrimp",
+      "cuisine": "Chinese",
+      "dietary_tags": [],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Cashew Chicken",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Moo Shu Pork",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Egg Foo Young",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Crispy Duck with Pancakes",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Black Pepper Beef",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Steamed Fish with Ginger",
+      "cuisine": "Chinese",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Cumin Lamb",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free", "spicy"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Congee with Pork",
+      "cuisine": "Chinese",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Scallion Pancakes",
+      "cuisine": "Chinese",
+      "dietary_tags": ["vegan", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Crispy Sesame Chicken",
+      "cuisine": "Chinese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Garlic Green Beans",
+      "cuisine": "Chinese",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Eggplant in Garlic Sauce",
+      "cuisine": "Chinese",
+      "dietary_tags": ["vegan", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Salmon Sashimi",
+      "cuisine": "Japanese",
+      "dietary_tags": ["gluten-free", "dairy-free", "quick"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Spicy Tuna Roll",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free", "spicy"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Dragon Roll",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "California Roll",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Rainbow Roll",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Tonkotsu Ramen",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Miso Ramen",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Shoyu Ramen",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Katsu Curry",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Beef Gyudon",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Pork Tonkatsu",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Teriyaki",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Salmon Teriyaki",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free", "gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Tempura Udon",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Cold Soba Noodles",
+      "cuisine": "Japanese",
+      "dietary_tags": ["vegan", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Okonomiyaki",
+      "cuisine": "Japanese",
+      "dietary_tags": [],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Takoyaki",
+      "cuisine": "Japanese",
+      "dietary_tags": [],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Edamame",
+      "cuisine": "Japanese",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free", "quick"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Gyoza",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Oyakodon",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Katsudon",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Unagi Don",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free", "gluten-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Chirashi Bowl",
+      "cuisine": "Japanese",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Miso Soup",
+      "cuisine": "Japanese",
+      "dietary_tags": ["vegetarian", "dairy-free", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Japanese Beef Curry",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Yakitori Skewers",
+      "cuisine": "Japanese",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Spicy Salmon Bowl",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free", "gluten-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Vegetable Tempura",
+      "cuisine": "Japanese",
+      "dietary_tags": ["vegan", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Shrimp Tempura",
+      "cuisine": "Japanese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Pad Thai",
+      "cuisine": "Thai",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Green Curry with Chicken",
+      "cuisine": "Thai",
+      "dietary_tags": ["gluten-free", "dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Red Curry with Beef",
+      "cuisine": "Thai",
+      "dietary_tags": ["gluten-free", "dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Massaman Curry",
+      "cuisine": "Thai",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Panang Curry with Pork",
+      "cuisine": "Thai",
+      "dietary_tags": ["gluten-free", "dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Tom Yum Soup",
+      "cuisine": "Thai",
+      "dietary_tags": ["gluten-free", "dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Tom Kha Gai",
+      "cuisine": "Thai",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Basil Chicken (Pad Krapow)",
+      "cuisine": "Thai",
+      "dietary_tags": ["dairy-free", "spicy", "quick"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Drunken Noodles (Pad Kee Mao)",
+      "cuisine": "Thai",
+      "dietary_tags": ["dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Thai Fried Rice",
+      "cuisine": "Thai",
+      "dietary_tags": ["dairy-free", "quick"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Pineapple Fried Rice",
+      "cuisine": "Thai",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Mango Sticky Rice",
+      "cuisine": "Thai",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Thai Spring Rolls",
+      "cuisine": "Thai",
+      "dietary_tags": ["vegetarian", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Satay with Peanut Sauce",
+      "cuisine": "Thai",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Larb (Spicy Meat Salad)",
+      "cuisine": "Thai",
+      "dietary_tags": ["gluten-free", "dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Papaya Salad (Som Tum)",
+      "cuisine": "Thai",
+      "dietary_tags": ["gluten-free", "dairy-free", "spicy", "quick"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Thai Basil Pork",
+      "cuisine": "Thai",
+      "dietary_tags": ["dairy-free", "spicy", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Pad See Ew",
+      "cuisine": "Thai",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Yellow Curry with Tofu",
+      "cuisine": "Thai",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Thai BBQ Chicken",
+      "cuisine": "Thai",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Crispy Pork Belly with Chinese Broccoli",
+      "cuisine": "Thai",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Boat Noodles",
+      "cuisine": "Thai",
+      "dietary_tags": ["dairy-free", "spicy"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Thai Omelette (Kai Jeow)",
+      "cuisine": "Thai",
+      "dietary_tags": ["gluten-free", "dairy-free", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Crab Fried Rice",
+      "cuisine": "Thai",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Khao Soi",
+      "cuisine": "Thai",
+      "dietary_tags": ["dairy-free", "spicy"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Tikka Masala",
+      "cuisine": "Indian",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Butter Chicken",
+      "cuisine": "Indian",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Lamb Vindaloo",
+      "cuisine": "Indian",
+      "dietary_tags": ["gluten-free", "dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Palak Paneer",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Chana Masala",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Dal Tadka",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Aloo Gobi",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Lamb Biryani",
+      "cuisine": "Indian",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Biryani",
+      "cuisine": "Indian",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Vegetable Biryani",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Tandoori Chicken",
+      "cuisine": "Indian",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Lamb Rogan Josh",
+      "cuisine": "Indian",
+      "dietary_tags": ["gluten-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Malai Kofta",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Masala Dosa",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Samosas",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegetarian", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Pakoras",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegetarian", "vegan", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Naan Bread",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Garlic Naan",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Korma",
+      "cuisine": "Indian",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Lamb Saag",
+      "cuisine": "Indian",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Baingan Bharta",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Paneer Tikka",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Madras",
+      "cuisine": "Indian",
+      "dietary_tags": ["gluten-free", "dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Bhindi Masala",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Matar Paneer",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Keema Curry",
+      "cuisine": "Indian",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Fish Curry",
+      "cuisine": "Indian",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Prawn Masala",
+      "cuisine": "Indian",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Idli with Sambar",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Pav Bhaji",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Chole Bhature",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegetarian", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Gulab Jamun",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Mango Lassi",
+      "cuisine": "Indian",
+      "dietary_tags": ["vegetarian", "gluten-free", "quick"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Lamb Keema with Peas",
+      "cuisine": "Indian",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Classic Cheeseburger",
+      "cuisine": "American",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Bacon Double Cheeseburger",
+      "cuisine": "American",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Mushroom Swiss Burger",
+      "cuisine": "American",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "BBQ Pulled Pork Sandwich",
+      "cuisine": "American",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Philly Cheesesteak",
+      "cuisine": "American",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Buffalo Wings",
+      "cuisine": "American",
+      "dietary_tags": ["gluten-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Nashville Hot Chicken",
+      "cuisine": "American",
+      "dietary_tags": ["dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Mac and Cheese",
+      "cuisine": "American",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Loaded Baked Potato",
+      "cuisine": "American",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "BLT Sandwich",
+      "cuisine": "American",
+      "dietary_tags": ["dairy-free", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Club Sandwich",
+      "cuisine": "American",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Reuben Sandwich",
+      "cuisine": "American",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Grilled Cheese with Tomato Soup",
+      "cuisine": "American",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Texas BBQ Brisket",
+      "cuisine": "American",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Baby Back Ribs",
+      "cuisine": "American",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Fried Chicken",
+      "cuisine": "American",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Fried Steak",
+      "cuisine": "American",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Meatloaf with Mashed Potatoes",
+      "cuisine": "American",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Hot Dogs with All the Fixings",
+      "cuisine": "American",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Sloppy Joes",
+      "cuisine": "American",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Pot Roast with Vegetables",
+      "cuisine": "American",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Shrimp and Grits",
+      "cuisine": "American",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "New England Lobster Roll",
+      "cuisine": "American",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Clam Chowder",
+      "cuisine": "American",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Cornbread with Honey Butter",
+      "cuisine": "American",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Cajun Jambalaya",
+      "cuisine": "American",
+      "dietary_tags": ["gluten-free", "dairy-free", "spicy"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Gumbo",
+      "cuisine": "American",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Tater Tot Casserole",
+      "cuisine": "American",
+      "dietary_tags": [],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Pot Pie",
+      "cuisine": "American",
+      "dietary_tags": [],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Beef Stroganoff",
+      "cuisine": "American",
+      "dietary_tags": [],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Crispy Onion Rings",
+      "cuisine": "American",
+      "dietary_tags": ["vegetarian", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Loaded Nachos",
+      "cuisine": "American",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Tuna Melt",
+      "cuisine": "American",
+      "dietary_tags": [],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Fish and Chips",
+      "cuisine": "American",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Cobb Salad",
+      "cuisine": "American",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Blackened Salmon",
+      "cuisine": "American",
+      "dietary_tags": ["gluten-free", "dairy-free", "spicy"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "New York Strip Steak",
+      "cuisine": "American",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Prime Rib",
+      "cuisine": "American",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Apple Pie",
+      "cuisine": "American",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Chocolate Chip Cookies",
+      "cuisine": "American",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Greek Salad",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["vegetarian", "gluten-free", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Souvlaki",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Lamb Souvlaki",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Gyros with Tzatziki",
+      "cuisine": "Mediterranean",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Falafel Wrap",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["vegan", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Hummus with Pita",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["vegan", "dairy-free", "quick"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Baba Ganoush",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Spanakopita",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Moussaka",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Lamb Kofta",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Grilled Halloumi Salad",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Dolmades",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Shakshuka",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Grilled Lamb Chops",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Mediterranean Mezze Platter",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Lemon Herb Grilled Chicken",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Fattoush Salad",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["vegan", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Tabbouleh",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["vegan", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Grilled Sea Bass",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Lamb Moussaka",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Shawarma Plate",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Stuffed Bell Peppers",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Mediterranean Grilled Vegetables",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Pastitsio",
+      "cuisine": "Mediterranean",
+      "dietary_tags": [],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Baklava",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Bibimbap",
+      "cuisine": "Korean",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Bulgogi",
+      "cuisine": "Korean",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Korean Fried Chicken",
+      "cuisine": "Korean",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Kimchi Jjigae",
+      "cuisine": "Korean",
+      "dietary_tags": ["gluten-free", "dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Sundubu Jjigae",
+      "cuisine": "Korean",
+      "dietary_tags": ["gluten-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Japchae",
+      "cuisine": "Korean",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Korean BBQ Short Ribs (Galbi)",
+      "cuisine": "Korean",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Tteokbokki",
+      "cuisine": "Korean",
+      "dietary_tags": ["vegan", "dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Samgyeopsal",
+      "cuisine": "Korean",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Haemul Pajeon",
+      "cuisine": "Korean",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Kimchi Fried Rice",
+      "cuisine": "Korean",
+      "dietary_tags": ["dairy-free", "spicy", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Jajangmyeon",
+      "cuisine": "Korean",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Dakgalbi",
+      "cuisine": "Korean",
+      "dietary_tags": ["dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Kimbap",
+      "cuisine": "Korean",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Korean Army Stew (Budae Jjigae)",
+      "cuisine": "Korean",
+      "dietary_tags": ["spicy"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Doenjang Jjigae",
+      "cuisine": "Korean",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Bossam",
+      "cuisine": "Korean",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Yangnyeom Chicken",
+      "cuisine": "Korean",
+      "dietary_tags": ["spicy"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Gamjatang",
+      "cuisine": "Korean",
+      "dietary_tags": ["gluten-free", "dairy-free", "spicy"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Mandu (Korean Dumplings)",
+      "cuisine": "Korean",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Pho Bo (Beef Pho)",
+      "cuisine": "Vietnamese",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Pho Ga (Chicken Pho)",
+      "cuisine": "Vietnamese",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Banh Mi Sandwich",
+      "cuisine": "Vietnamese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Fresh Spring Rolls",
+      "cuisine": "Vietnamese",
+      "dietary_tags": ["gluten-free", "dairy-free", "quick"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Bun Cha",
+      "cuisine": "Vietnamese",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Vermicelli Noodle Bowl",
+      "cuisine": "Vietnamese",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Lemongrass Chicken",
+      "cuisine": "Vietnamese",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Com Tam (Broken Rice)",
+      "cuisine": "Vietnamese",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Caramelized Pork Belly",
+      "cuisine": "Vietnamese",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Cao Lau",
+      "cuisine": "Vietnamese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Banh Xeo",
+      "cuisine": "Vietnamese",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Vietnamese Coffee",
+      "cuisine": "Vietnamese",
+      "dietary_tags": ["gluten-free", "quick"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Bo Luc Lac (Shaking Beef)",
+      "cuisine": "Vietnamese",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Mi Quang",
+      "cuisine": "Vietnamese",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Vietnamese Grilled Pork Chops",
+      "cuisine": "Vietnamese",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Beef Shawarma",
+      "cuisine": "Middle Eastern",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Lamb Shawarma",
+      "cuisine": "Middle Eastern",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Shawarma Wrap",
+      "cuisine": "Middle Eastern",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Mansaf",
+      "cuisine": "Middle Eastern",
+      "dietary_tags": [],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Lamb Kofta Kebab",
+      "cuisine": "Middle Eastern",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Beef Kofta",
+      "cuisine": "Middle Eastern",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Mujadara",
+      "cuisine": "Middle Eastern",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Kibbeh",
+      "cuisine": "Middle Eastern",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Maqluba",
+      "cuisine": "Middle Eastern",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Lamb Kabsa",
+      "cuisine": "Middle Eastern",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Kabsa",
+      "cuisine": "Middle Eastern",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Fatayer",
+      "cuisine": "Middle Eastern",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Lahmacun",
+      "cuisine": "Middle Eastern",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Shish Tawook",
+      "cuisine": "Middle Eastern",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Kunafa",
+      "cuisine": "Middle Eastern",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Buttermilk Pancakes",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Belgian Waffles",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Eggs Benedict",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Eggs Florentine",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Avocado Toast with Poached Eggs",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["vegetarian", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "French Toast",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Full English Breakfast",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Shakshuka with Crusty Bread",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Breakfast Burrito",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Omelette with Cheese and Herbs",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["vegetarian", "gluten-free", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Smoked Salmon Bagel",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Acai Bowl",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Overnight Oats",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["vegetarian", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Eggs in a Basket",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["vegetarian", "dairy-free", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Corned Beef Hash",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Biscuits and Gravy",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": [],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Croque Madame",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Dutch Baby Pancake",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Breakfast Hash with Sweet Potatoes",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Blueberry Muffins",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Banana Pancakes",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Eggs Royale",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Cinnamon Rolls",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Granola with Greek Yogurt",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Eggs Scrambled with Smoked Salmon",
+      "cuisine": "Breakfast/Brunch",
+      "dietary_tags": ["gluten-free", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Caesar Salad",
+      "cuisine": "Salads & Light",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Grilled Chicken Caesar Salad",
+      "cuisine": "Salads & Light",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Asian Sesame Chicken Salad",
+      "cuisine": "Salads & Light",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Quinoa Buddha Bowl",
+      "cuisine": "Salads & Light",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Mediterranean Grain Bowl",
+      "cuisine": "Salads & Light",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Poke Bowl",
+      "cuisine": "Salads & Light",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Nicoise Salad",
+      "cuisine": "Salads & Light",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Spinach Strawberry Salad",
+      "cuisine": "Salads & Light",
+      "dietary_tags": ["vegetarian", "gluten-free", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Waldorf Salad",
+      "cuisine": "Salads & Light",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Burrata Salad with Peaches",
+      "cuisine": "Salads & Light",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Kale and Avocado Salad",
+      "cuisine": "Salads & Light",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Thai Beef Salad",
+      "cuisine": "Salads & Light",
+      "dietary_tags": ["gluten-free", "dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Chopped Italian Salad",
+      "cuisine": "Salads & Light",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Shrimp Avocado Salad",
+      "cuisine": "Salads & Light",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Southwest Chicken Salad",
+      "cuisine": "Salads & Light",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Farro Salad with Roasted Vegetables",
+      "cuisine": "Salads & Light",
+      "dietary_tags": ["vegan", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Beet and Goat Cheese Salad",
+      "cuisine": "Salads & Light",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Watermelon Feta Salad",
+      "cuisine": "Salads & Light",
+      "dietary_tags": ["vegetarian", "gluten-free", "quick"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Noodle Soup",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Beef Chili",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["gluten-free", "dairy-free", "spicy"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Vegetarian Chili",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free", "spicy"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "New England Clam Chowder",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "French Onion Soup",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Butternut Squash Soup",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Minestrone",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["vegan", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Split Pea Soup",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Beef Stew",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Irish Lamb Stew",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Tortilla Soup",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["gluten-free", "spicy"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Creamy Mushroom Soup",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Lentil Soup",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Lobster Bisque",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Tuscan White Bean Soup",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["vegan", "gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Broccoli Cheddar Soup",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Hungarian Goulash",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Moroccan Lamb Tagine",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Tortilla Soup",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Corn Chowder",
+      "cuisine": "Soups & Stews",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Chocolate Lava Cake",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "New York Cheesecake",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Crème Brûlée",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Brownies",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Ice Cream Sundae",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Banana Split",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Carrot Cake",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Molten Peanut Butter Cake",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Fruit Tart",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Chocolate Mousse",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Red Velvet Cake",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Key Lime Pie",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Sticky Toffee Pudding",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Peach Cobbler",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Macarons",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Bread Pudding",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Affogato",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian", "gluten-free", "quick"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "S'mores",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Lemon Bars",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Mochi Ice Cream",
+      "cuisine": "Desserts & Snacks",
+      "dietary_tags": ["vegetarian", "gluten-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Beef Tacos with Cilantro Lime Crema",
+      "cuisine": "Mexican",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Shrimp Scampi",
+      "cuisine": "Italian",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Honey Garlic Chicken Thighs",
+      "cuisine": "American",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Lamb Doner Kebab",
+      "cuisine": "Middle Eastern",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "takeout",
+      "photo_url": null
+    },
+    {
+      "name": "Spicy Szechuan Noodles",
+      "cuisine": "Chinese",
+      "dietary_tags": ["vegan", "dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Chicken Adobo",
+      "cuisine": "Filipino",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Pork Sisig",
+      "cuisine": "Filipino",
+      "dietary_tags": ["gluten-free", "dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Lumpia (Filipino Spring Rolls)",
+      "cuisine": "Filipino",
+      "dietary_tags": ["dairy-free"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Crispy Fish Sandwich",
+      "cuisine": "American",
+      "dietary_tags": [],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Spicy Korean Rice Cakes",
+      "cuisine": "Korean",
+      "dietary_tags": ["vegan", "dairy-free", "spicy"],
+      "prep_type": "either",
+      "photo_url": null
+    },
+    {
+      "name": "Lamb Chops with Mint Sauce",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "homemade",
+      "photo_url": null
+    },
+    {
+      "name": "Greek Lamb Gyro Plate",
+      "cuisine": "Mediterranean",
+      "dietary_tags": ["gluten-free"],
+      "prep_type": "either",
+      "photo_url": null
+    }
+  ]
+}
